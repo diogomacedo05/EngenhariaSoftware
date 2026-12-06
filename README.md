@@ -1,4 +1,4 @@
-# EngenhariaSoftware
+# Engenharia Software
 Link for the mockup: https://www.figma.com/design/BoxM3IlIspAu5u5Q9w8h3i/Engenharia-de-Software?node-id=1669-162202&t=bBzi96FslhCZJpPI-1
 
 🏠 IMOIA Smart — The Future of Real Estate
